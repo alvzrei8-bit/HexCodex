@@ -21,7 +21,7 @@ A lightweight Python utility that translates between text and hexadecimal, with 
 ## Installation
 
 ```bash
-git clone https://github.com/yourname/hexcodex.git
+git clone https://github.com/alvzrei8-bit/HexCodex/
 cd hexcodex
 ```
 
